@@ -12,5 +12,5 @@
 
 Der Account wurde erstellt.
 
-<img width="1295" height="517" alt="image" src="https://github.com/user-attachments/assets/1cc3513e-aeb2-417c-b998-792b7612711c" />
+<img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/1cc3513e-aeb2-417c-b998-792b7612711c" />
 
