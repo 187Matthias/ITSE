@@ -28,5 +28,5 @@ Der Account wurde erstellt.
 - Set the target scope:
   Die Seite scopen die man haben will und diese dann Filtern in HTTP History bei Proxy.
 
-  <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/b1cd1a2b-7e2f-43dc-a2a5-0408db39c856" />
+  <img width="1300" height="137" alt="image" src="https://github.com/user-attachments/assets/b1cd1a2b-7e2f-43dc-a2a5-0408db39c856" />
 
