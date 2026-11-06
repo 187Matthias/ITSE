@@ -19,7 +19,8 @@ Der Account wurde erstellt.
 - Intercepting a request:
   Der Anleitung folgen um einen Request abzufangen.
 
--Modifying HTTP requests with Burp Proxy
+-Modifying HTTP requests with Burp Proxy:
+
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/203baf89-f6fc-4665-bb58-2cee9fdc2ec3" />
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/4b9b8668-e7ae-4b63-842c-4ee02828568d" />
 
