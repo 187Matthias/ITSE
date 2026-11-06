@@ -22,7 +22,11 @@ Der Account wurde erstellt.
 -Modifying HTTP requests with Burp Proxy:
 
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/203baf89-f6fc-4665-bb58-2cee9fdc2ec3" />
+
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/4b9b8668-e7ae-4b63-842c-4ee02828568d" />
 
+- Set the target scope:
+  Die Seite scopen die man haben will und diese dann Filtern in HTTP History bei Proxy.
 
+  <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/b1cd1a2b-7e2f-43dc-a2a5-0408db39c856" />
 
