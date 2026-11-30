@@ -36,4 +36,11 @@ Der Account wurde erstellt.
 
 Der Account wurde erstellt.
 
-Übung  3.4 (TryHackMe – Neighbour)
+## Übung  3.4 (TryHackMe – Neighbour)
+### Übung (Neighbour – Vorbereitung)
+
+Über https://tryhackme.com/access OpenVPN auf Kali installieren. Danach mit dem Befehl `sudo openvpn ~/Downloads/username.ovpn` sich mit der LabMachine verbinden. 
+
+Ping test:   
+<img width="515" height="203" alt="image" src="https://github.com/user-attachments/assets/5cdc1620-92e9-475b-9ef0-78a3ccebd417" />
+
