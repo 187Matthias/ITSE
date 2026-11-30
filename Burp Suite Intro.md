@@ -53,3 +53,14 @@ Kommentar:
 
 Guest login:   
 <img width="1493" height="296" alt="image" src="https://github.com/user-attachments/assets/d60a19d0-7452-4276-8da5-ecd77a643be1" />
+
+### Übung (Die Schwachstelle)
+
+Man muss sich als erstes mit User = guest und Password = guest sich anmelden, da diese im Kommentar der Login Page steht. Danach sieht man in der URL das man mit User = guest angemeldet ist. Wenn man den Wert in der Url auf User = admin setzt kommt man ohne Passwort Abfrage auf die Admin Page.   
+
+<img width="1852" height="252" alt="image" src="https://github.com/user-attachments/assets/4da7c054-ac90-46a9-a59f-c03378ea2438" />
+
+
+### Übung (Flag und Dokumentation)   
+
+<img width="1571" height="200" alt="image" src="https://github.com/user-attachments/assets/6e2f0bb6-cd64-4a76-a058-be94ac06bc3c" />
