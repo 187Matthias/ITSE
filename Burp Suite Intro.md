@@ -44,3 +44,10 @@ Der Account wurde erstellt.
 Ping test:   
 <img width="515" height="203" alt="image" src="https://github.com/user-attachments/assets/5cdc1620-92e9-475b-9ef0-78a3ccebd417" />
 
+### Übung (URL und Quelltext untersuchen)
+
+Auf welcher Verzeichnisdatei man derzeit ist (in dem Fall sind wir in index.php oder login.php). Die daten in dem Formular werden über POST geschickt und werden nicht in der URL angezeigt. Und es gibt einen User = guest mit Password = guest in den Kommentaren dem Code.
+
+<img width="787" height="47" alt="image" src="https://github.com/user-attachments/assets/4a975d1f-3a90-40f0-8cdc-2d8537d512db" />
+
+<img width="1493" height="296" alt="image" src="https://github.com/user-attachments/assets/d60a19d0-7452-4276-8da5-ecd77a643be1" />
