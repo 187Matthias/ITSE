@@ -72,6 +72,15 @@ Im Code wurde nicht abgefragt, ob der User die Berechtigung hat, diese Seite öf
 
 ### Challenge (IDOR in der OWASP Top 10)
 
+Insecure Direct Object Reference hat in den aktuellen OWASP Top 10 (Ausgabe 2025) keinen eigenen Punkt. Es fällt unter `Broken Access Control`. Diese Kategorie steht weiterhin auf Platz 1.
+
+## Reales Beispiel: First American Financial (2019)
+
+Der US-Versicherer für Immobilientitel First American betrieb ein webbasiertes Dokumentensystem. Jedes Dokument bekam eine fortlaufende Nummer, die direkt in der URL stand (z. B. `DocumentID=000000121`). Ein Immobilienentwickler bemerkte, dass er fremde Dokumente öffnen konnte, wenn er in einem gültigen Link nur eine Ziffer änderte.
+
+KrebsOnSecurity bestätigte den Fund im Mai 2019. Rund **885 Millionen Dateien** aus bis zu 16 Jahren waren ohne Anmeldung abrufbar, darunter Kontonummern, Kontoauszüge, Hypotheken- und Steuerunterlagen, Sozialversicherungsnummern und Führerscheinbilder. Fachleute (u. a. von HackerOne) stuften den Fall als IDOR ein. Danach ermittelte die US-Börsenaufsicht SEC, und die New Yorker Finanzaufsicht (NYDFS) schloss mit dem Unternehmen eine Einigung (Consent Order).
+
+**Kern des Problems:** Der Server prüfte nur, ob die Dokument-ID existiert, aber nicht, ob der Anfragende das Dokument sehen darf. Die fortlaufenden IDs machten das massenhafte Abrufen zusätzlich leicht.
 
 
 
