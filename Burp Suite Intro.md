@@ -74,7 +74,7 @@ Im Code wurde nicht abgefragt, ob der User die Berechtigung hat, diese Seite öf
 
 Insecure Direct Object Reference hat in den aktuellen OWASP Top 10 (Ausgabe 2025) keinen eigenen Punkt. Es fällt unter `Broken Access Control`. Diese Kategorie steht weiterhin auf Platz 1.
 
-## Reales Beispiel: First American Financial (2019)
+#### Reales Beispiel: First American Financial (2019)
 
 Der US-Versicherer für Immobilientitel First American betrieb ein webbasiertes Dokumentensystem. Jedes Dokument bekam eine fortlaufende Nummer, die direkt in der URL stand (z. B. `DocumentID=000000121`). Ein Immobilienentwickler bemerkte, dass er fremde Dokumente öffnen konnte, wenn er in einem gültigen Link nur eine Ziffer änderte.
 
