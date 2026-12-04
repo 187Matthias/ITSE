@@ -17,7 +17,7 @@ Der Account wurde erstellt.
 - Intercepting a request:
   Der Anleitung folgen um einen Request abzufangen.
 
--Modifying HTTP requests with Burp Proxy:
+- Modifying HTTP requests with Burp Proxy:
 
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/203baf89-f6fc-4665-bb58-2cee9fdc2ec3" />
 
@@ -65,9 +65,13 @@ Man muss sich als erstes mit User = guest und Password = guest sich anmelden, da
 
 <img width="1571" height="200" alt="image" src="https://github.com/user-attachments/assets/6e2f0bb6-cd64-4a76-a058-be94ac06bc3c" />
 
-Im Code wurde nicht abgefragt, ob der User auf die Seite die Berechtigung diese Seite öffnen zu dürfen (es gibt keine Authorization Abfrage).
+Im Code wurde nicht abgefragt, ob der User die Berechtigung hat, diese Seite öffnen zu dürfen (es gibt keine Authorization Abfrage).
 `Broken Access Control` heißt dieser Exploit über die URL.
 
-`Serverseitige Berechtigungsprüfung bei jedem Zugriff`: Vor der Auslieferung prüfen, ob das Objekt dem Benutzer aus der Session gehört oder er dafür berechtigt ist. Beispiel für eine Datenbankabfrage:
+`Serverseitige Berechtigungsprüfung bei jedem Zugriff`: Vor der Auslieferung prüfen, ob das Objekt dem Benutzer aus der Session gehört oder er dafür berechtigt ist.
+
+### Challenge (IDOR in der OWASP Top 10)
+
+
 
 
