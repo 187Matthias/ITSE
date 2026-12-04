@@ -65,4 +65,9 @@ Man muss sich als erstes mit User = guest und Password = guest sich anmelden, da
 
 <img width="1571" height="200" alt="image" src="https://github.com/user-attachments/assets/6e2f0bb6-cd64-4a76-a058-be94ac06bc3c" />
 
-Im Code wurde einfach nicht abgefragt, ob der User auf die Seite die Berechtigung hat, diese öffnen zu können (es gibt keine Authorization Abfrage).
+Im Code wurde nicht abgefragt, ob der User auf die Seite die Berechtigung diese Seite öffnen zu dürfen (es gibt keine Authorization Abfrage).
+`Broken Access Control` heißt dieser Exploit über die URL.
+
+`Serverseitige Berechtigungsprüfung bei jedem Zugriff`: Vor der Auslieferung prüfen, ob das Objekt dem Benutzer aus der Session gehört oder er dafür berechtigt ist. Beispiel für eine Datenbankabfrage:
+
+
